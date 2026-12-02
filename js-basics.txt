@@ -1,0 +1,5 @@
+JavaScript basics in 100 words
+
+Guide: MDN JavaScript first steps.
+
+Variables are named containers for information a program needs, such as a visitor’s chosen theme or the email typed into a form. Use let when a value may change and const when its binding should stay fixed. Functions are reusable blocks of code that perform a task, such as checking an email address or switching colours. They can accept inputs and return results. Events are things the browser detects, including clicks, typing, form submissions, and scrolling. Event listeners run functions in response. Together, these building blocks let JavaScript turn a static portfolio into a page that responds to its visitors.
